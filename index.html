@@ -1362,6 +1362,7 @@ body.calm .fx{opacity:1!important;transform:none!important;transition:none!impor
 .tg-panel>.kicker,.tg-panel>.sec-title{display:none!important}
 .tg-panel.tg-in{animation:tgIn .55s cubic-bezier(.2,.8,.2,1)}
 @keyframes tgIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media(min-width:900px){#projects .tg-tabs{gap:6px}#projects .tg-tab{padding:12px 10px;letter-spacing:.08em;gap:7px}}
 @media(max-width:560px){.tg-bar{top:62px}.tg-tab{padding:11px 13px;font-size:10.5px}}
 </style>
 </head>
@@ -1494,7 +1495,7 @@ setTimeout(function(){if(l&&!l.classList.contains('done'))window.__hideLoader();
     <div class="kicker mono"><span class="num">02</span> — Work</div>
     <h2 class="sec-title reveal">Selected work</h2>
     <p class="section-lead reveal">CGI films, reels, motion, brand design, shoots and websites. Pick a category.</p>
-    <div class="tg-bar"><div class="tg-tabs" role="tablist" aria-label="Work"><button class="tg-tab on" role="tab" id="tab-showreel" data-target="showreel" aria-controls="showreel" aria-selected="true" tabindex="0" type="button"><span class="tg-n">01</span>Films</button><button class="tg-tab" role="tab" id="tab-marketing-reels" data-target="marketing-reels" aria-controls="marketing-reels" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">02</span>Reels</button><button class="tg-tab" role="tab" id="tab-motion-graphics" data-target="motion-graphics" aria-controls="motion-graphics" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">03</span>Motion</button><button class="tg-tab" role="tab" id="tab-design" data-target="design" aria-controls="design" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">04</span>Design</button><button class="tg-tab" role="tab" id="tab-brand-photoshoots" data-target="brand-photoshoots" aria-controls="brand-photoshoots" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">05</span>Photoshoots</button><button class="tg-tab" role="tab" id="tab-vibe-coding" data-target="vibe-coding" aria-controls="vibe-coding" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">06</span>Web builds</button><button class="tg-tab" role="tab" id="tab-portfolio" data-target="portfolio" aria-controls="portfolio" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">07</span>More work</button></div></div>
+    <div class="tg-bar"><div class="tg-tabs" role="tablist" aria-label="Work"><button class="tg-tab on" role="tab" id="tab-showreel" data-target="showreel" aria-controls="showreel" aria-selected="true" tabindex="0" type="button"><span class="tg-n">01</span>Films</button><button class="tg-tab" role="tab" id="tab-marketing-reels" data-target="marketing-reels" aria-controls="marketing-reels" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">02</span>Reels</button><button class="tg-tab" role="tab" id="tab-motion-graphics" data-target="motion-graphics" aria-controls="motion-graphics" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">03</span>Motion</button><button class="tg-tab" role="tab" id="tab-design" data-target="design" aria-controls="design" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">04</span>Design</button><button class="tg-tab" role="tab" id="tab-brand-photoshoots" data-target="brand-photoshoots" aria-controls="brand-photoshoots" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">05</span>Photoshoots</button><button class="tg-tab" role="tab" id="tab-vibe-coding" data-target="vibe-coding" aria-controls="vibe-coding" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">06</span>Web builds</button><button class="tg-tab" role="tab" id="tab-game-builds" data-target="game-builds" aria-controls="game-builds" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">07</span>Game builds</button><button class="tg-tab" role="tab" id="tab-claude-artifacts" data-target="claude-artifacts" aria-controls="claude-artifacts" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">08</span>Claude artifacts</button><button class="tg-tab" role="tab" id="tab-portfolio" data-target="portfolio" aria-controls="portfolio" aria-selected="false" tabindex="-1" type="button"><span class="tg-n">09</span>More work</button></div></div>
     <div class="tg-panels">
 <section id="showreel" class="tg-panel" role="tabpanel" aria-labelledby="tab-showreel">
     <div class="kicker mono"><span class="num">04</span> — Watch The Work</div>
@@ -1834,7 +1835,35 @@ setTimeout(function(){if(l&&!l.classList.contains('done'))window.__hideLoader();
 
     </div>
   </section>
-<section id="portfolio" class="tg-panel" role="tabpanel" aria-labelledby="tab-portfolio" hidden>
+<section id="game-builds" class="tg-panel" role="tabpanel" aria-labelledby="tab-game-builds" hidden>
+    <div class="kicker mono"><span class="num">10</span> — Game Builds</div>
+    <h2 class="sec-title reveal">Game builds</h2>
+    <p class="section-lead reveal">Playable games I've designed and shipped with AI-assisted development.</p>
+    <div class="vibe-grid reveal">
+
+      <a class="vibe-embed corner-brackets" href="https://arshoottag.netlify.app/" target="_blank" rel="noopener">
+        <img src="game-arstrike.jpg" alt="AR Strike — multiplayer camera shooter game" loading="lazy">
+        <div class="vibe-overlay">AR Strike ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="claude-artifacts" class="tg-panel" role="tabpanel" aria-labelledby="tab-claude-artifacts" hidden>
+    <div class="kicker mono"><span class="num">11</span> — Claude Artifacts</div>
+    <h2 class="sec-title reveal">Claude artifacts</h2>
+    <p class="section-lead reveal">Interactive pages and real-time 3D scenes built and published as Claude artifacts.</p>
+    <div class="vibe-grid reveal">
+
+      <a class="vibe-embed corner-brackets" href="https://claude.ai/artifact/RqJaJnvD9kKfC2gBmjH1xg" target="_blank" rel="noopener">
+        <img src="artifact-storm.jpg" alt="Storm passage — real-time 3D container ship scene" loading="lazy">
+        <div class="vibe-overlay">Storm passage ↗</div>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="portfolio" class="tg-panel" role="tabpanel" aria-labelledby="tab-portfolio" hidden>
     <div class="kicker mono"><span class="num">14</span> — Watch More</div>
     <h2 class="sec-title reveal">Selected work</h2>
     <p class="section-lead reveal">Go deeper into the portfolio, agency work and design case studies.</p>
